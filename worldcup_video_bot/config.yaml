@@ -1,0 +1,37 @@
+dry_run: true
+download_dir: "worldcup_video_bot/videos"
+clips_dir: "worldcup_video_bot/outputs/clips"
+highlights_dir: "worldcup_video_bot/outputs/highlights"
+state_file: "worldcup_video_bot/state/seen_urls.json"
+
+max_videos_per_run: 1
+min_video_duration_seconds: 60
+max_video_duration_seconds: 1800
+download_format: "bestvideo*+bestaudio/best"
+download_format_sort: "res,fps"
+
+clip_before_goal_seconds: 25
+clip_after_goal_seconds: 20
+final_video_max_seconds: 180
+
+telegram:
+  enabled: true
+  send_video: true
+  use_env_proxy: false
+
+live_stream:
+  enabled: true
+  url: "https://live.yes2049.com/channels/cctv5/?ref=BY42772"
+  segment_seconds: 10
+  buffer_minutes: 10
+  screenshot_interval_seconds: 2
+  score_crop_region:
+    x: 0
+    y: 0
+    w: 500
+    h: 120
+
+highlight:
+  before_seconds: 30
+  after_seconds: 30
+  min_score_confidence: 0.6

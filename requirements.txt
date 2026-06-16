@@ -1,0 +1,11 @@
+yt-dlp
+PyYAML
+feedparser
+opencv-python
+pytesseract
+scenedetect
+moviepy
+python-dotenv
+requests
+python-telegram-bot
+browser-cookie3

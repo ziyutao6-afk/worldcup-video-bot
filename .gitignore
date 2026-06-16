@@ -7,3 +7,21 @@ dist
 
 .DS_Store
 *.log
+.env
+cookies.txt
+temp_cookies.txt
+.python_packages/
+__pycache__/
+*.pyc
+
+worldcup_video_bot/live_buffer/*
+!worldcup_video_bot/live_buffer/.gitkeep
+worldcup_video_bot/logs/*
+!worldcup_video_bot/logs/.gitkeep
+worldcup_video_bot/outputs/clips/*
+!worldcup_video_bot/outputs/clips/.gitkeep
+worldcup_video_bot/outputs/highlights/*
+!worldcup_video_bot/outputs/highlights/.gitkeep
+worldcup_video_bot/state/yt_dlp_cache/
+worldcup_video_bot/videos/*
+!worldcup_video_bot/videos/.gitkeep

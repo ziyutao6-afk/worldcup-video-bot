@@ -1,0 +1,33 @@
+youtube_channels:
+  - name: FIFA
+    url: "https://www.youtube.com/@fifa/videos"
+  - name: ESPN FC
+    url: "https://www.youtube.com/@ESPNFC/videos"
+
+playlists:
+  - name: worldcup_highlights
+    url: ""
+
+instagram_accounts:
+  - name: FIFA World Cup Instagram
+    url: "https://www.instagram.com/fifaworldcup/"
+  - name: FIFA Instagram
+    url: "https://www.instagram.com/fifa/"
+  - name: ESPN FC Instagram
+    url: "https://www.instagram.com/espnfc/"
+
+rss_feeds:
+  - name: football_news
+    url: ""
+
+keywords:
+  - World Cup
+  - FIFA World Cup
+  - football
+  - soccer
+  - goal
+  - highlights
+  - full match highlights
+  - penalty
+  - red card
+  - last minute goal
